@@ -1,5 +1,3 @@
-# Documentation for the Project.
-
 ## Entwicklungsumgebung und Software
 * Flutter
 * Firebase (Everything at backend)
