@@ -1,10 +1,5 @@
 # Documentation for the Project.
 
-## Initial Thoughts
-
-* Maintasks
-* Do if possible - Backlog -
-
 ## Entwicklungsumgebung und Software
 * Flutter
 * Firebase (Everything at backend)
@@ -17,6 +12,14 @@
 - Routen
 - Manuelles Tracking
 - Accounts (Google)
+
+## Backlog
+- Challenge gegen andere
+- Battle Hour
+- Belohunungen für Dailies
+- Max Speed
+- PTs (Gym)
+- andere Einladen
 
 ## Time tracking
 Als Zeiterfassungstool haben wir uns für Everhour entschieden.
