@@ -8,7 +8,7 @@ firebase login
 ```
 This will prompt you to login to firebase.
 
-## Setup
+## Setup Mobil App
 first you need to install the flutterfire cli
 ```bash 
 dart pub global activate flutterfire_cli
