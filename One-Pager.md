@@ -22,8 +22,6 @@
 ## Time tracking
 Als Zeiterfassungstool haben wir uns für Everhour entschieden.
 
-## Whole Text
-
 ## MoveUp – Der Fitness-Challenge-Tracker
 
 **Kurzbeschreibung:** 
