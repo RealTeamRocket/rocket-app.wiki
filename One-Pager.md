@@ -1,6 +1,6 @@
 ## Entwicklungsumgebung und Software
 * Flutter
-* Firebase (Everything at backend)
+* Go
 
 ## Features
 - Track Schritte, Geschwindigkeit, Time
