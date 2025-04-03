@@ -3,6 +3,7 @@
 
 ## Docker
 - Docker also needs an environment variables.
+- The `.env` file should be in the `rocket-backend/` dir
 - These variables get used when docker compose builds the docker containers
 - The variables specify the db information
 ```blaintext
@@ -19,5 +20,8 @@ BLUEPRINT_DB_SCHEMA=
 
 
 ## Flutter
-- flutter need to have a .env file in the root of the mobile_app/ dir.
+- flutter need to have a `.env` file in the root of the `mobile_app/` dir.
 - This is for the backend url so that flutter knows which ip address the backend has and is able to call the apis.
+```blaintext
+BACKEND_URL=
+```
